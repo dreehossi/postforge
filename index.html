@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PostForge — imagens para partilhar em segundos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><h1>PostForge</h1><p>Transforme ideias em imagens partilháveis.</p></header>
+<section>
+<label for="title">Título</label>
+<textarea id="title" rows="3" maxlength="140">O futuro pertence a quem começa hoje.</textarea>
+<label for="price">Preço (opcional)</label>
+<input id="price" maxlength="24" placeholder="Ex.: 5.000 Kz">
+<label for="brand">Nome do negócio (opcional)</label>
+<input id="brand" maxlength="40" placeholder="Ex.: Loja da Ana">
+<label for="format">Formato</label>
+<select id="format">
+<option value="1080x1080">Instagram Post — 1080 × 1080</option>
+<option value="1080x1920">Instagram Story — 1080 × 1920</option>
+<option value="1200x627">LinkedIn — 1200 × 627</option>
+<option value="1200x630">Facebook — 1200 × 630</option>
+</select>
+<label for="style">Estilo</label>
+<select id="style">
+<option value="min">Minimalista</option>
+<option value="grad">Gradiente</option>
+<option value="promo">Promoção</option>
+</select>
+<button id="download">Descarregar PNG</button>
+</section>
+<section><canvas id="c" aria-label="Pré-visualização"></canvas></section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
